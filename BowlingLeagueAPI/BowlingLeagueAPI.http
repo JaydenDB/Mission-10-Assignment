@@ -1,0 +1,6 @@
+@BowlingLeagueAPI_HostAddress = http://localhost:5000
+
+GET {{BowlingLeagueAPI_HostAddress}}/api/bowlers
+Accept: application/json
+
+###
